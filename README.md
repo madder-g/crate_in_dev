@@ -1,5 +1,6 @@
 # Setup
 
+
 Before running `cargo`: 
 
 setup your config file at the root of the project to set the default registry to our private registry.
